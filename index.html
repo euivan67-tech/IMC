@@ -1,0 +1,44 @@
+<meta charset="UTF-8">
+
+<script>
+    function pular() {
+        document.write("<br>");
+    }
+
+    function mostra(frase) {
+        document.write(frase);
+        pular()
+    }
+
+    function formula(calculo) {
+        if (calculo < 18.5) {
+            mostra("Abaixo do peso");
+            document.write("Seu imc é ", calculo)
+        }
+        else if (calculo >= 18.5 && calculo <= 24.9) {
+            mostra("Peso normal")
+            document.write("Seu imc é ", calculo)
+        }
+        else if (calculo >= 25 && calculo <= 29.9) {
+            mostra("Sobrepeso")
+            document.write("Seu imc é ", calculo)
+        }
+        else if (calculo >= 30 && calculo <= 35.9) {
+            mostra("Obesidade grau |")
+            document.write("Seu imc é ", calculo)
+        }
+        else if (calculo >= 35 && calculo <= 39.9) {
+            mostra("Obesidade grau ||")
+            document.write("Seu imc é ", calculo)
+        }
+        else if (calculo >= 40) {
+            mostra("Obesidade grau ||")
+            document.write("Seu imc é ", calculo)
+        }
+    }
+    let peso = (prompt("Quanto você pesa?").replace(",", "."));
+    let altura = (prompt("Qual sua altura?").replace(",", "."));
+    alturaAltura = (altura * altura)
+    calculo = (peso / alturaAltura)
+    formula(calculo)
+</script>
